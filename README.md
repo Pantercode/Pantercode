@@ -1,10 +1,6 @@
 <div align="center">
 
 <a href="https://pantercode.github.io/Pantercode/game/">
-  <img src="assets/smash.svg" width="100%" alt="A pantera do Pantercode estoura o chão">
-</a>
-
-<a href="https://pantercode.github.io/Pantercode/game/">
   <img src="assets/bullet-time.svg" width="100%" alt="MARCELL.EXE Bullet Time: Marcell para as balas no ar e acerta o vilão com um Data Blast. Clique para jogar">
 </a>
 
