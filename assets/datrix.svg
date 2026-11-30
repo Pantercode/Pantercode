@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-label="DATA OVERRIDE: Marcell para as balas no ar e acerta o vilão com um Data Blast. Clique para jogar">
-  <title>DATA OVERRIDE</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-label="DATRIX: Marcell para as balas no ar e acerta o vilão com um Data Blast. Clique para jogar">
+  <title>DATRIX</title>
   <defs>
     <radialGradient id="orb"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#4ade80" stop-opacity=".8"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
     <radialGradient id="vig" cx="40%" cy="70%" r="70%"><stop offset=".3" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".7"/></radialGradient>
@@ -147,7 +147,7 @@
     <text class="btt" x="450" y="140">⏱ BULLET TIME</text>
   </g>
 
-  <text class="title" x="450" y="62">DATA OVERRIDE</text>
+  <text class="title" x="450" y="62">DATRIX</text>
   <text class="sub" x="450" y="92">PARE AS BALAS · CORRIJA OS GLITCHES · DATA BLAST</text>
   <text class="cta" x="880" y="426" text-anchor="end" style="text-anchor:end">▶ CLIQUE PARA JOGAR</text>
 

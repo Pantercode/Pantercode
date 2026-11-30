@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DATA OVERRIDE</title>
+<title>DATRIX</title>
 <style>
   :root{--g:#22c55e;--bg:#020804}
   *{box-sizing:border-box;margin:0}
@@ -24,7 +24,7 @@
 </style>
 </head>
 <body>
-<h1>DATA OVERRIDE</h1>
+<h1>DATRIX</h1>
 <div class="cab"><canvas id="c" width="960" height="540"></canvas><button id="fs" title="Tela cheia">⛶ TELA CHEIA</button></div>
 <p class="help">
   <b>← →</b> ou <b>A D</b> mover · <b>↑ / W / Espaço</b> pular · <b>J</b> soco · <b>K</b> Data Blast
@@ -438,7 +438,7 @@ function draw(){
   if(state === 'title' || state === 'over'){
     g.fillStyle = 'rgba(0,0,0,.72)'; g.fillRect(0, 0, W, H);
     g.textAlign = 'center'; g.fillStyle = '#4ade80'; g.font = '900 54px Courier New';
-    g.fillText(state === 'title' ? 'DATA OVERRIDE' : 'CONEXÃO PERDIDA', W / 2, H / 2 - 70);
+    g.fillText(state === 'title' ? 'DATRIX' : 'CONEXÃO PERDIDA', W / 2, H / 2 - 70);
     g.font = '700 17px Courier New'; g.fillStyle = '#bbf7d0';
     if(state === 'title'){
       g.fillText('Saia do notebook, pare as balas e corrija os GLITCHES', W / 2, H / 2 - 30);
