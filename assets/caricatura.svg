@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Caricatura de Marcell Felipe">
+  <title>Marcell · Player 1</title>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#2b5585"/>
+      <stop offset=".6" stop-color="#152b47"/>
+      <stop offset="1" stop-color="#0b1526"/>
+    </radialGradient>
+    <radialGradient id="skin" cx="45%" cy="38%" r="65%">
+      <stop offset="0" stop-color="#b57650"/>
+      <stop offset=".7" stop-color="#9a5f3c"/>
+      <stop offset="1" stop-color="#7d4a2d"/>
+    </radialGradient>
+    <linearGradient id="suit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6b7079"/>
+      <stop offset="1" stop-color="#474b52"/>
+    </linearGradient>
+    <clipPath id="eyeL"><ellipse cx="160" cy="162" rx="17" ry="11"/></clipPath>
+    <clipPath id="eyeR"><ellipse cx="240" cy="162" rx="17" ry="11"/></clipPath>
+  </defs>
+  <style>
+    .head{animation:bob 3s ease-in-out infinite}
+    .lid{transform-box:fill-box;transform-origin:center;animation:blink 4s infinite}
+    .spark{transform-box:fill-box;transform-origin:center;animation:spark 4s infinite}
+    .tw{animation:tw 2s ease-in-out infinite}
+    .tag{font:900 16px 'Courier New',monospace;fill:#facc15;letter-spacing:4px}
+    @keyframes bob{50%{transform:translateY(-4px) rotate(-1deg)}}
+    @keyframes blink{0%,92%,100%{transform:scaleY(0)}95%{transform:scaleY(1)}}
+    @keyframes spark{0%,55%{transform:scale(0) rotate(0)}62%{transform:scale(1.2) rotate(90deg)}70%,100%{transform:scale(0) rotate(180deg)}}
+    @keyframes tw{50%{opacity:.15}}
+  </style>
+
+  <rect width="400" height="400" rx="24" fill="url(#bg)"/>
+  <g fill="#e6edf3">
+    <rect class="tw" x="40" y="60" width="4" height="4"/>
+    <rect class="tw" x="350" y="90" width="4" height="4" style="animation-delay:.7s"/>
+    <rect class="tw" x="60" y="250" width="4" height="4" style="animation-delay:1.3s"/>
+    <rect class="tw" x="335" y="230" width="4" height="4" style="animation-delay:.4s"/>
+  </g>
+  <text class="tag" x="200" y="30" text-anchor="middle">PLAYER 1</text>
+
+  <!-- corpo pequeno (estilo caricatura) -->
+  <path d="M100 400 Q104 322 200 306 Q296 322 300 400Z" fill="url(#suit)"/>
+  <rect x="178" y="262" width="44" height="50" fill="#7d4a2d"/>
+  <path d="M170 300 L200 352 L230 300 L222 296 L200 318 L178 296Z" fill="#f8fafc"/>
+  <path d="M170 300 L200 352 L182 400 L140 400 L150 330Z" fill="#555a62"/>
+  <path d="M230 300 L200 352 L218 400 L260 400 L250 330Z" fill="#555a62"/>
+  <path d="M192 318 L208 318 L205 331 L195 331Z" fill="#1e2a4a"/>
+  <path d="M195 331 L205 331 L212 382 L200 398 L188 382Z" fill="#22305a"/>
+  <path d="M199 334 L201 334 L203 380 L200 384 L197 380Z" fill="#2f3f73" opacity=".7"/>
+
+  <g class="head">
+    <!-- orelhas -->
+    <ellipse cx="106" cy="172" rx="15" ry="24" fill="#8a5434"/>
+    <ellipse cx="294" cy="172" rx="15" ry="24" fill="#8a5434"/>
+    <ellipse cx="108" cy="172" rx="7" ry="13" fill="#6e3f24"/>
+    <ellipse cx="292" cy="172" rx="7" ry="13" fill="#6e3f24"/>
+
+    <!-- cabeça grande -->
+    <path d="M110 150 Q110 62 200 60 Q290 62 290 150 Q292 232 252 266 Q200 296 148 266 Q108 232 110 150Z" fill="url(#skin)"/>
+
+    <!-- cabelo cacheado curto -->
+    <path d="M108 146 Q102 52 200 44 Q298 52 292 146 Q286 108 262 98 Q200 84 138 98 Q114 108 108 146Z" fill="#17110e"/>
+    <g fill="#17110e">
+      <circle cx="122" cy="96" r="13"/><circle cx="142" cy="74" r="14"/><circle cx="168" cy="58" r="14"/>
+      <circle cx="196" cy="52" r="15"/><circle cx="224" cy="56" r="14"/><circle cx="252" cy="70" r="14"/>
+      <circle cx="274" cy="90" r="13"/><circle cx="286" cy="116" r="10"/><circle cx="114" cy="120" r="10"/>
+    </g>
+    <g fill="none" stroke="#2c211b" stroke-width="2" stroke-linecap="round">
+      <path d="M140 76 q6 -6 12 0"/><path d="M180 58 q6 -6 12 0"/><path d="M215 60 q6 -6 12 0"/>
+      <path d="M250 74 q6 -6 12 0"/><path d="M160 86 q6 -6 12 0"/><path d="M232 84 q6 -6 12 0"/>
+      <path d="M198 74 q6 -6 12 0"/><path d="M125 100 q6 -6 12 0"/><path d="M265 98 q6 -6 12 0"/>
+    </g>
+
+    <!-- barba -->
+    <path d="M116 192 Q118 250 156 274 Q200 300 244 274 Q282 250 284 192 Q276 236 246 250 Q222 260 200 260 Q178 260 154 250 Q124 236 116 192Z" fill="#1f1612"/>
+    <path d="M116 192 Q118 250 156 274 Q200 300 244 274 Q282 250 284 192" fill="none" stroke="#17110e" stroke-width="3"/>
+
+    <!-- sobrancelhas -->
+    <path d="M138 138 Q160 124 184 134" fill="none" stroke="#17110e" stroke-width="8" stroke-linecap="round"/>
+    <path d="M216 134 Q240 124 262 138" fill="none" stroke="#17110e" stroke-width="8" stroke-linecap="round"/>
+
+    <!-- olhos sorrindo -->
+    <ellipse cx="160" cy="162" rx="17" ry="11" fill="#fff"/>
+    <ellipse cx="240" cy="162" rx="17" ry="11" fill="#fff"/>
+    <g clip-path="url(#eyeL)"><circle cx="162" cy="162" r="9" fill="#3a1f12"/><circle cx="162" cy="162" r="4" fill="#0b0705"/><circle cx="165" cy="159" r="2.5" fill="#fff"/>
+      <rect class="lid" x="140" y="148" width="40" height="28" fill="#9a5f3c"/></g>
+    <g clip-path="url(#eyeR)"><circle cx="242" cy="162" r="9" fill="#3a1f12"/><circle cx="242" cy="162" r="4" fill="#0b0705"/><circle cx="245" cy="159" r="2.5" fill="#fff"/>
+      <rect class="lid" x="220" y="148" width="40" height="28" fill="#9a5f3c"/></g>
+    <path d="M142 158 Q160 146 178 158" fill="none" stroke="#5a3320" stroke-width="3" stroke-linecap="round"/>
+    <path d="M222 158 Q240 146 258 158" fill="none" stroke="#5a3320" stroke-width="3" stroke-linecap="round"/>
+    <path d="M146 174 Q160 180 174 174" fill="none" stroke="#7d4a2d" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M226 174 Q240 180 254 174" fill="none" stroke="#7d4a2d" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- nariz -->
+    <path d="M190 168 Q186 194 176 200 Q188 212 200 207 Q212 212 224 200 Q214 194 210 168" fill="#8f5636" stroke="#6e3f24" stroke-width="3" stroke-linejoin="round"/>
+    <ellipse cx="189" cy="202" rx="5" ry="3" fill="#4a2817"/>
+    <ellipse cx="211" cy="202" rx="5" ry="3" fill="#4a2817"/>
+
+    <!-- bochechas -->
+    <ellipse cx="140" cy="204" rx="16" ry="10" fill="#c98560" opacity=".45"/>
+    <ellipse cx="260" cy="204" rx="16" ry="10" fill="#c98560" opacity=".45"/>
+
+    <!-- bigode -->
+    <path d="M158 220 Q178 208 200 214 Q222 208 242 220 Q222 214 200 220 Q178 214 158 220Z" fill="#17110e"/>
+
+    <!-- sorriso grande -->
+    <path d="M154 224 Q200 276 246 224 Q200 238 154 224Z" fill="#fff" stroke="#4a1f12" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M168 230 L170 241 M184 233 L185 246 M200 234 L200 248 M216 233 L215 246 M232 230 L230 241" stroke="#e2e8f0" stroke-width="2"/>
+    <path d="M170 250 Q200 266 230 250" fill="none" stroke="#7a3a22" stroke-width="3" stroke-linecap="round"/>
+    <path class="spark" d="M236 232 l3 -9 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3Z" fill="#fff"/>
+  </g>
+</svg>
