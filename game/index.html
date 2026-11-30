@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MARCELL.EXE · Bullet Time</title>
+<title>DATA OVERRIDE</title>
 <style>
   :root{--g:#22c55e;--bg:#020804}
   *{box-sizing:border-box;margin:0}
   body{background:var(--bg);color:#d1fae5;font-family:'Courier New',monospace;min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:14px;padding:14px}
   h1{font-size:18px;letter-spacing:6px;color:var(--g);text-shadow:0 0 12px #22c55e}
-  .cab{width:min(960px,100%);position:relative;border:3px solid var(--g);border-radius:8px;box-shadow:0 0 40px #22c55e44;overflow:hidden}
+  .cab{width:min(1400px,100%,calc((100vh - 150px) * 16 / 9));position:relative;border:3px solid var(--g);border-radius:8px;box-shadow:0 0 40px #22c55e44;overflow:hidden}
   canvas{width:100%;display:block;background:#000}
   .cab::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(#ffffff08 0 1px,transparent 1px 3px)}
   .help{font-size:13px;color:#6ee7b7;text-align:center;line-height:1.7}
@@ -18,11 +18,14 @@
   .pad button{font:900 16px 'Courier New',monospace;min-width:58px;height:54px;border-radius:12px;border:2px solid var(--g);background:#052e16;color:#bbf7d0;touch-action:none}
   @media (pointer:coarse){.pad{display:flex}}
   a{color:#4ade80}
+  #fs{position:absolute;right:10px;bottom:10px;z-index:2;font:700 12px 'Courier New',monospace;padding:6px 10px;border-radius:8px;border:1px solid var(--g);background:#000a;color:#bbf7d0;cursor:pointer}
+  .cab:fullscreen{width:100vw;height:100vh;border:0;border-radius:0;display:flex;align-items:center;justify-content:center;background:#000}
+  .cab:fullscreen canvas{width:min(100vw,calc(100vh * 16 / 9));height:auto}
 </style>
 </head>
 <body>
-<h1>MARCELL.EXE · BULLET TIME</h1>
-<div class="cab"><canvas id="c" width="960" height="540"></canvas></div>
+<h1>DATA OVERRIDE</h1>
+<div class="cab"><canvas id="c" width="960" height="540"></canvas><button id="fs" title="Tela cheia">⛶ TELA CHEIA</button></div>
 <p class="help">
   <b>← →</b> ou <b>A D</b> mover · <b>↑ / W / Espaço</b> pular · <b>J</b> soco · <b>K</b> Data Blast
   · <b>L / Shift</b> (segurar) Bullet Time · <b>U</b> Mega Blast · <b>Enter</b> conectar<br>
@@ -429,13 +432,13 @@ function draw(){
 
   if(state === 'intro'){
     g.textAlign = 'left'; g.font = '700 16px Courier New'; g.fillStyle = '#4ade80';
-    const lines = ['> conexão estabelecida', '> carregando MARCELL.EXE ...', '> ' + TOOLS.length + ' ferramentas no arsenal', '> modo BULLET TIME desbloqueado'];
+    const lines = ['> conexão estabelecida', '> carregando jogador: Marcell ...', '> ' + TOOLS.length + ' ferramentas no arsenal', '> modo BULLET TIME desbloqueado'];
     lines.forEach((l, i) => { const k = introT - i * 40; if(k > 0) g.fillText(l.slice(0, k), 30, 40 + i * 24); });
   }
   if(state === 'title' || state === 'over'){
     g.fillStyle = 'rgba(0,0,0,.72)'; g.fillRect(0, 0, W, H);
     g.textAlign = 'center'; g.fillStyle = '#4ade80'; g.font = '900 54px Courier New';
-    g.fillText(state === 'title' ? 'MARCELL.EXE' : 'CONEXÃO PERDIDA', W / 2, H / 2 - 70);
+    g.fillText(state === 'title' ? 'DATA OVERRIDE' : 'CONEXÃO PERDIDA', W / 2, H / 2 - 70);
     g.font = '700 17px Courier New'; g.fillStyle = '#bbf7d0';
     if(state === 'title'){
       g.fillText('Saia do notebook, pare as balas e corrija os GLITCHES', W / 2, H / 2 - 30);
@@ -458,6 +461,7 @@ addEventListener('keydown', e => {
 addEventListener('keyup', e => keys[e.key] = false);
 addEventListener('blur', () => Object.keys(keys).forEach(k => keys[k] = false));
 cv.addEventListener('pointerdown', start);
+document.getElementById('fs').addEventListener('click', e => { e.stopPropagation(); const el = document.querySelector('.cab'); document.fullscreenElement ? document.exitFullscreen() : el.requestFullscreen && el.requestFullscreen(); });
 document.querySelectorAll('.pad button').forEach(b => {
   const k = b.dataset.k;
   b.addEventListener('pointerdown', e => { e.preventDefault(); keys[k] = true; start(); });
