@@ -5,10 +5,10 @@
 </a>
 
 <a href="https://pantercode.github.io/Pantercode/game/">
-  <img src="assets/arcade.svg" width="100%" alt="Data Arcade: a pantera desvia dos barris do BUG_404. Clique para jogar">
+  <img src="assets/bullet-time.svg" width="100%" alt="MARCELL.EXE Bullet Time: Marcell para as balas no ar e acerta o vilão com um Data Blast. Clique para jogar">
 </a>
 
-### 🕹️ [**▶ JOGAR O DATA ARCADE**](https://pantercode.github.io/Pantercode/game/) · 🕶️ [**▶ MARCELL.EXE: BULLET TIME**](https://pantercode.github.io/Pantercode/game/bullet-time/)
+### 🕶️ [**▶ JOGAR MARCELL.EXE: BULLET TIME**](https://pantercode.github.io/Pantercode/game/)
 
 <a href="https://portifoliomarcelloliveira.vercel.app/"><img src="https://img.shields.io/badge/Portfólio-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"></a>
 <a href="https://www.linkedin.com/in/marcell-felipe-de-paula-oliveira-219525199/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
